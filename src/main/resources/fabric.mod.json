@@ -1,0 +1,30 @@
+{
+  "accessWidener": "matebal.accesswidener",
+  "schemaVersion": 1,
+  "id": "trollhack",
+  "version": "1.0",
+  "name": "trollhack",
+  "description": "Minecraft Modification",
+  "authors": [
+    "nekropsixoz"
+  ],
+  "contact": {
+    "website": "https://github.com/nekropsixoz",
+    "repo": "none"
+  },
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "wtf.dettex.Main"
+    ]
+  },
+  "mixins": [
+    "mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.8",
+    "fabric": "*",
+    "minecraft": "~1.21.4"
+  }
+}
